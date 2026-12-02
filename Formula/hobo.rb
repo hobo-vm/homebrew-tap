@@ -4,8 +4,8 @@
 class Hobo < Formula
   desc "Ephemeral macOS, Linux and Windows VMs on Apple Silicon, built from recipes"
   homepage "https://hobo.gsquared.app/"
-  url "https://github.com/hobo-vm/hobo/releases/download/v0.4.0/hobo-0.4.0.tar.gz"
-  sha256 "279cd4111a9c829c07c1892c3a870138cc32643489fd1b5cfe317fc367f43947"
+  url "https://github.com/hobo-vm/hobo/releases/download/v0.6.0/hobo-0.6.0.tar.gz"
+  sha256 "e6a35047f470203fc6c0c16b63fa5a679a91d41542abe8da914e92f04036eef1"
   license "Apache-2.0"
 
   depends_on arch: :arm64
